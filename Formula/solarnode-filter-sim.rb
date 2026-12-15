@@ -5,26 +5,26 @@
 class SolarnodeFilterSim < Formula
   desc "Tool to simulate solarnode filter execution flows"
   homepage "https://github.com/SolarNetwork/solarnode-filter-sim"
-  url "https://github.com/SolarNetwork/solarnode-filter-sim/archive/refs/tags/0.9.0.tar.gz"
-  version "0.9.0"
-  sha256 "8b32c1d08c66922549b9256003be41348fc2eb8a7998e8cde0ee544074aaa3ee"
+  url "https://github.com/SolarNetwork/solarnode-filter-sim/archive/refs/tags/0.10.0.tar.gz"
+  version "0.10.0"
+  sha256 "85de580a6513f33aed479e08784e78c2cb958788b9e20b41593fd95d9f3aafbc"
 
   on_macos do
     on_arm do
-      url "https://github.com/SolarNetwork/solarnode-filter-sim/releases/download/0.9.0/solarnode-filter-sim-0.9.0-darwin-arm64.tar.gz"
-      sha256 "be4a4bdfc4b8f73f1bde22631222fa29467511041b16ad76e4485c3319d1ced1"
+      url "https://github.com/SolarNetwork/solarnode-filter-sim/releases/download/0.10.0/solarnode-filter-sim-0.10.0-darwin-arm64.tar.gz"
+      sha256 "81c41fa0b8f48c25ff417ba123f555976680a000f73dacee35c4b8ad70166191"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/SolarNetwork/solarnode-filter-sim/releases/download/0.9.0/solarnode-filter-sim-0.9.0-linux-amd64.tar.gz"
-      sha256 "6b02126e85e23398e9b6c57f4ed8ef4d7b7a31ff5788a59de1954ea8587b1f31"
+      url "https://github.com/SolarNetwork/solarnode-filter-sim/releases/download/0.10.0/solarnode-filter-sim-0.10.0-linux-amd64.tar.gz"
+      sha256 "14012387aef5f269eb83d6271b647f83dfbea6cb5a03c7b25923890affeef0dc"
     end
 
     on_arm do
-      url "https://github.com/SolarNetwork/solarnode-filter-sim/releases/download/0.9.0/solarnode-filter-sim-0.9.0-linux-arm64.tar.gz"
-      sha256 "2850abcebd69b35cadd774e2b5f29a657d3b075c2dfaea3d2743e3efc2419555"
+      url "https://github.com/SolarNetwork/solarnode-filter-sim/releases/download/0.10.0/solarnode-filter-sim-0.10.0-linux-arm64.tar.gz"
+      sha256 "a5e60da42dd1fe2af56b5aa8955e63843fcddc9488cb3fa7c4fdeef3d16aa6c6"
     end
   end
 
